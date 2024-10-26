@@ -1,0 +1,26 @@
+{
+  "header": {
+    "home": "Home",
+    "download": "Download App",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "service": "Workshop Owner?"
+  },
+
+  "home": {
+    "header": "The Perfect Platform Connecting You with Your Car Workshop",
+    "para": "Now with our app, your workshop is in your pocket: your comprehensive center for car maintenance. Benefit from a vast database of workshops and mechanics, and get free advice from our experts.",
+    "btn": "Get the App Now"
+  },
+  "second": {
+    "head": "Have You Ever Had Trouble Finding a Workshop or Even Identifying Your Car's Problem?",
+    "para": "Car maintenance just got smarter. With our app, you can enjoy a smooth and personalized maintenance experience. Find workshops near you, compare prices, and get tailored recommendations for your car. If you need help, our smart assistant is ready to answer all your questions. Download the app now and make car maintenance enjoyable."
+  },
+  "seoMega": {
+    "home": {
+      "title": "Your Trusted Car Service Connection",
+      "description": "Find the ideal car service workshops near you with our app. Simplify your car maintenance with expert guidance, price comparisons, and smart recommendations, all in one place."
+    }
+  },
+  "lang": "Ar"
+}

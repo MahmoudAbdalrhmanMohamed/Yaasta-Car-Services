@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media all and (-webkit-min-device-pixel-ratio: 0) and (min-resolution: 0.001dpcm) {
+  *::-webkit-scrollbar {
+    width: 0.5rem;
+    background: #030712;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #030712;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #bdbdbd;
+    border-radius: 1rem;
+    transition: 1s;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #6e6e6e;
+  }
+}
+
+/* firfox */
+@-moz-document url-prefix() {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.05) transparent;
+  }
+}
+
+.containerClass {
+  @apply px-4 md:px-8;
+}
+
+.router-link-active {
+  @apply border-b ;
+}

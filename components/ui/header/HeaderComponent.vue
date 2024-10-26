@@ -1,0 +1,49 @@
+<template>
+  <header class="px-4 md:px-8 pt-6 sticky top-4 z-40">
+    <nav
+      ref="navBar"
+      class="py-4 px-11 grid grid-cols-12 items-center z-10 rounded-[20px] backdrop-blur-[35px] bg-gray-950"
+    >
+      <nuxt-link to="/">
+        <img
+          loading="eager"
+          class="w-[55px] semi:col-span-1 h-[40px] col-span-6 transition-all duration-300 hover:scale-110 hover:rotate-12"
+          src="/logo.svg"
+          alt="img"
+        />
+      </nuxt-link>
+      <UiHeaderLargeComponent class="semi:grid hidden col-span-11" />
+      <UiHeaderSmallComponent
+        class="semi:hidden col-span-6 col-start-7 justify-self-end"
+      />
+    </nav>
+  </header>
+</template>
+
+<script setup>
+import { useI18n } from "vue-i18n";
+
+const { locale } = useI18n();
+
+const direction = computed(() => (locale.value === "ar" ? "rtl" : "ltr"));
+
+useHead({
+  bodyAttrs: {
+    style: {
+      direction: direction,
+    },
+  },
+  htmlAttrs: {
+    lang: locale,
+  },
+  link: [
+    {
+      rel: "preload",
+      as: "image",
+      href: "/logo.svg",
+      fetchpriority: "high",
+      type: "image/svg+xml",
+    },
+  ],
+});
+</script>
