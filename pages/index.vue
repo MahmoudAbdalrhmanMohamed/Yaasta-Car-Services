@@ -32,5 +32,6 @@ useSeoMeta({
   ogImageHeight: "350",
   ogImageWidth: "350",
   ogImageType: "image/svg+xml",
+  ogType: "image/svg+xml",
 });
 </script>
