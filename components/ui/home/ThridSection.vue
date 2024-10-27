@@ -1,7 +1,7 @@
 <template>
   <section class="my-16">
     <h3 class="containerClass text-textBlue font-bold text-2xl text-center">
-      وقتك ثمين، لذلك نجعل صيانة سيارتك أسرع.
+      {{ $t("thrid.head") }}
     </h3>
     <div
       class="containerClass grid place-items-center grid-cols-1 md:grid-cols-2 semi:grid-cols-3 gap-4 my-8"
@@ -21,11 +21,10 @@
         </div>
         <div class="space-y-2">
           <p class="text-textBlue font-bold text-lg">
-            حلول سريعة وموثوقة لسيارتك
+            {{ $t("thrid.e1.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
-            المنصة المثالية التي تجمع بين أصحاب السيارات ومقدمي الخدمات في مكان
-            واحد.
+            {{ $t("thrid.e1.para") }}
           </p>
         </div>
       </div>
@@ -41,11 +40,10 @@
         ></video>
         <div class="space-y-2">
           <p class="text-textBlue font-bold text-lg">
-            حلول سياراتك في متناول يدك
+            {{ $t("thrid.e3.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
-            حدد موقعك و نوع الخدمة التي تحتاجها، وسنقدم لك قائمة بأفضل الورشات
-            القريبة.
+            {{ $t("thrid.e3.para") }}
           </p>
         </div>
       </div>
@@ -66,11 +64,10 @@
         </div>
         <div class="space-y-2">
           <p class="text-textBlue font-bold text-lg">
-            مساعدك الذكي على مدار الساعة
+            {{ $t("thrid.e2.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
-            مستعد لمساعدتك في أي وقت, اشرح إليه مشكلتك، وسيزودك بأفضل الحلول
-            المقترحة.
+            {{ $t("thrid.e2.para") }}
           </p>
         </div>
       </div>
@@ -89,17 +86,14 @@
       <div
         class="mx-4 md:mx-8 bg-gray-50 space-y-[10px] py-7 px-4 md:py-14 md:px-6 border-2 text-center md:text-start rounded-[20px] border-gray-200"
       >
-        <h4 class="text-textBlue font-bold text-2xl">من هو مساعدك الذكي؟</h4>
+        <h4 class="text-textBlue font-bold text-2xl">
+          {{ $t("thrid.h4.head") }}
+        </h4>
         <p class="text-[20px] leading-[30px] text-gray-800 font-medium">
-          هو خبير السيارات الافتراضي الذي يعمل على مدار الساعة. باستخدام أحدث
-          تقنيات الذكاء الاصطناعي، يمكن لمساعدنا الذكي تشخيص أعطال سيارتك بدقة
-          متناهية. بمجرد وصفك للمشكلة، سيقدم لك المساعد مجموعة من الحلول
-          المقترحة، ويساعدك في تحديد الورشة الأنسب لإصلاح سيارتك.
+          {{ $t("thrid.h4.para1") }}
         </p>
         <p class="text-[20px] leading-[30px] text-gray-800 font-medium">
-          ستطيع مساعدنا الذكي تحسين قدرته على فهم استفساراتك وتقديم إجابات أكثر
-          دقة مع مرور الوقت. نحن نعمل باستمرار على تطوير مساعدنا الذكي لضمان
-          حصولك على أفضل تجربة ممكنة.
+          {{ $t("thrid.h4.para2") }}
         </p>
       </div>
     </div>
