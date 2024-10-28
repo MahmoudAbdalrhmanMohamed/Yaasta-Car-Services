@@ -1,6 +1,6 @@
 <template>
   <section
-    class="shadow-b-xl flex flex-col-reverse md:grid md:grid-cols-2 containerClass gap-8 my-8"
+    class="shadow-b-xl overflow-hidden flex flex-col-reverse md:grid md:grid-cols-2 containerClass gap-8 my-8"
   >
     <div class="relative h-[255px] md:h-[500px] grid place-items-center">
       <NuxtImg
@@ -29,7 +29,7 @@
       ></div>
     </div>
     <div class="my-auto space-y-4">
-      <h2 class="font-bold text-textBlue text-2xl">
+      <h2 class="font-bold text-gray-950 text-2xl">
         {{ $t("second.head") }}
       </h2>
       <p class="text-gray-800 font-medium text-base md:text-xl">

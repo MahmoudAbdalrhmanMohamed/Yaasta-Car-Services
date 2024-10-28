@@ -19,26 +19,26 @@
         >
           <NuxtLink
             :to="localPath('/')"
-            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-orange-600 active:text-orange-600 hover:border-b-orange-600 active:border-b-orange-600"
+            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
           >
             {{ $t("header.home") }}</NuxtLink
           >
           <hr class="w-[2px] h-6 hidden md:inline-block bg-db rounded-2xl" />
           <NuxtLink
             :to="localPath('/')"
-            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-orange-600 active:text-orange-600 hover:border-b-orange-600 active:border-b-orange-600"
+            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
             >{{ $t("header.download") }}</NuxtLink
           >
           <hr class="w-[2px] h-6 hidden md:inline-block bg-db rounded-2xl" />
           <NuxtLink
             :to="localPath('/contact-us')"
-            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-orange-600 active:text-orange-600 hover:border-b-orange-600 active:border-b-orange-600"
+            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
             >{{ $t("header.contact") }}</NuxtLink
           >
           <hr class="w-[2px] h-6 hidden md:inline-block bg-db rounded-2xl" />
           <NuxtLink
             :to="localPath('/about-us')"
-            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-orange-600 active:text-orange-600 hover:border-b-orange-600 active:border-b-orange-600"
+            class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
             >{{ $t("header.about") }}</NuxtLink
           >
         </div>
@@ -73,22 +73,22 @@
         <div class="flex gap-2 md:gap-4 items-center cursor-pointer">
           <Icon
             name="mdi:whatsapp"
-            class="hover:text-orange-600 hover:rotate-45 active:rotate-45 active:text-orange-600 transition-all duration-300 text-gray-50"
+            class="hover:text-greenColor hover:rotate-45 active:rotate-45 active:text-greenColor transition-all duration-300 text-gray-50"
             size="2rem"
           />
           <Icon
             name="mdi:telegram"
-            class="hover:text-orange-600 hover:rotate-45 active:rotate-45 active:text-orange-600 transition-all duration-300 text-gray-50"
+            class="hover:text-greenColor hover:rotate-45 active:rotate-45 active:text-greenColor transition-all duration-300 text-gray-50"
             size="2rem"
           />
           <Icon
             name="teenyicons:facebook-outline"
-            class="hover:text-orange-600 hover:rotate-45 active:rotate-45 active:text-orange-600 transition-all duration-300 text-gray-50"
+            class="hover:text-greenColor hover:rotate-45 active:rotate-45 active:text-greenColor transition-all duration-300 text-gray-50"
             size="2rem"
           />
           <Icon
             name="mdi:instagram"
-            class="hover:text-orange-600 hover:rotate-45 active:rotate-45 active:text-orange-600 transition-all duration-300 text-gray-50"
+            class="hover:text-greenColor hover:rotate-45 active:rotate-45 active:text-greenColor transition-all duration-300 text-gray-50"
             size="2rem"
           />
         </div>

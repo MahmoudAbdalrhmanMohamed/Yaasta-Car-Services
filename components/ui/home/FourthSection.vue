@@ -1,6 +1,6 @@
 <template>
   <section class="containerClass text-center my-8">
-    <h5 class="text-2xl md:text-3xl font-bold text-textBlue">
+    <h5 class="text-2xl md:text-3xl font-bold text-gray-950">
       {{ $t("fourth.head") }}
     </h5>
     <p class="text-base md:text-xl font-medium text-gray-600">
@@ -23,11 +23,11 @@
           />
         </svg>
         <NuxtImg
-          src="images/fourth/phones.png"
+          src="images/fourth/phones.webp"
           format="webp"
           loading="lazy"
           placeholder
-          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[388px] h-[517px]"
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[244px] h-[325px] md:w-[388px] md:h-[517px]"
           alt="img"
         />
       </div>

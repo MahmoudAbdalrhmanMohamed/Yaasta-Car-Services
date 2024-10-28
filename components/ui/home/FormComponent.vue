@@ -16,52 +16,56 @@
         <p class="text-lg block md:inline-block">
           {{ $t("contactus.address.head") }}
         </p>
-        <p class="inline-block">{{ $t("contactus.address.para") }}</p>
+        <p class="inline-block text-black font-semibold">
+          {{ $t("contactus.address.para") }}
+        </p>
       </div>
       <div class="text-gray-600 flex-wrap flex items-center gap-2">
         <Icon name="mdi:timer-outline" class="text-gray-600" size="1.5rem" />
         <p class="text-lg block md:inline-block">
           {{ $t("contactus.work.head") }}
         </p>
-        <p class="inline-block">{{ $t("contactus.work.para") }}</p>
+        <p class="inline-block text-black font-semibold">
+          {{ $t("contactus.work.para") }}
+        </p>
       </div>
       <div class="text-gray-600 flex-wrap flex items-center gap-2">
         <Icon name="mdi:email-outline" class="text-gray-600" size="1.5rem" />
         <p class="text-lg block md:inline-block">
           {{ $t("contactus.mail.head") }}
         </p>
-        <p class="inline-block">username1@gmail.com</p>
+        <p class="inline-block text-black font-semibold">username1@gmail.com</p>
       </div>
       <div class="text-gray-600 flex-wrap flex items-center gap-2">
         <Icon name="solar:phone-outline" class="text-gray-600" size="1.5rem" />
         <p class="text-lg block md:inline-block">
           {{ $t("contactus.phone.head") }}
         </p>
-        <p class="inline-block">01223456789</p>
+        <p class="inline-block text-black font-semibold">01223456789</p>
       </div>
       <hr class="w-[185px] bg-gray-600 h-[1px]" />
       <div class="flex gap-2 cursor-pointer">
         <Icon
           name="mdi:whatsapp"
-          class="hover:text-textBlue active:text-textBlue transition-all duration-300 text-gray-950"
+          class="hover:text-greenColor active:text-greenColor transition-all duration-300 text-gray-950"
           size="2rem"
         />
         <hr class="w-[2px] h-8 bg-gray-600" />
         <Icon
           name="mdi:telegram"
-          class="hover:text-textBlue active:text-textBlue transition-all duration-300 text-gray-950"
+          class="hover:text-greenColor active:text-greenColor transition-all duration-300 text-gray-950"
           size="2rem"
         />
         <hr class="w-[2px] h-8 bg-gray-600" />
         <Icon
           name="teenyicons:facebook-outline"
-          class="text-gray-950 hover:text-textBlue active:text-textBlue transition-all duration-300"
+          class="hover:text-greenColor active:text-greenColor transition-all duration-300 text-gray-950"
           size="2rem"
         />
         <hr class="w-[2px] h-8 bg-gray-600" />
         <Icon
           name="mdi:instagram"
-          class="hover:text-textBlue active:text-textBlue transition-all duration-300 text-gray-950"
+          class="hover:text-greenColor active:text-greenColor transition-all duration-300 text-gray-950"
           size="2rem"
         />
       </div>
@@ -126,7 +130,7 @@
       <button
         type="submit"
         :disabled="isSubmitting"
-        class="w-full text-white hover:bg-textBlue transition-all duration-300 active:bg-textBlue bg-gray-950 rounded-lg py-[10px] text-center px-6"
+        class="w-full text-white hover:bg-greenColor transition-all duration-300 active:bg-greenColor bg-gray-950 rounded-lg py-[10px] text-center px-6"
         :class="{ isSubmitting: 'bg-gray-300' }"
       >
         {{ $t("contactus.form.submit") }}

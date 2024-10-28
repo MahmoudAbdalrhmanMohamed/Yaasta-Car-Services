@@ -19,6 +19,7 @@ export default {
         e6: "#E6F2E6",
         a6: "#A6A6A6",
         db: "#D1D5DB",
+        greenColor: "#2B962B",
       },
       boxShadow: {
         shadowCustom: "0px 2px 4px 0px #0000001A",

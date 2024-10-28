@@ -32,13 +32,14 @@
         </div>
       </div>
       <div class="md:hidden grid place-items-center gap-4">
-        {{ $t("fivth.download2") }}
-        <p class="font-bold text-2xl text-gray-950"></p>
+        <p class="font-bold text-2xl text-gray-950">
+          {{ $t("fivth.download2") }}
+        </p>
         <p class="text-gray-600 font-medium text-base my-4">
           {{ $t("fivth.download2para") }}
         </p>
         <div
-          class="w-60 my-4 bg-black cursor-pointer select-none active:bg-textBlue transition-all duration-300 flex items-center justify-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
+          class="w-60 my-4 bg-black cursor-pointer select-none active:bg-greenColor transition-all duration-300 flex items-center justify-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
         >
           <div>
             <p class="text-[15px] leading-[15px]">{{ $t("fivth.app") }}</p>
@@ -49,7 +50,7 @@
           <Icon name="mdi:apple" size="2rem" />
         </div>
         <div
-          class="w-60 my-4 justify-center bg-black cursor-pointer select-none active:bg-textBlue transition-all duration-300 flex items-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
+          class="w-60 my-4 justify-center bg-black cursor-pointer select-none active:bg-greenColor transition-all duration-300 flex items-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
         >
           <div>
             <p class="text-[15px] leading-[15px]">{{ $t("fivth.play") }}</p>

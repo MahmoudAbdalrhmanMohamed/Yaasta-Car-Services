@@ -1,6 +1,6 @@
 <template>
   <section class="my-16">
-    <h3 class="containerClass text-textBlue font-bold text-2xl text-center">
+    <h3 class="containerClass text-gray-950 font-bold text-2xl text-center">
       {{ $t("thrid.head") }}
     </h3>
     <div
@@ -20,7 +20,7 @@
           ></video>
         </div>
         <div class="space-y-2">
-          <p class="text-textBlue font-bold text-lg">
+          <p class="text-gray-950 font-bold text-lg">
             {{ $t("thrid.e1.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
@@ -39,7 +39,7 @@
           preload="none"
         ></video>
         <div class="space-y-2">
-          <p class="text-textBlue font-bold text-lg">
+          <p class="text-gray-950 font-bold text-lg">
             {{ $t("thrid.e3.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
@@ -63,7 +63,7 @@
           ></video>
         </div>
         <div class="space-y-2">
-          <p class="text-textBlue font-bold text-lg">
+          <p class="text-gray-950 font-bold text-lg">
             {{ $t("thrid.e2.head") }}
           </p>
           <p class="text-gray-700 text-base max-w-60">
@@ -78,15 +78,14 @@
           loading="lazy"
           alt="img"
           class="aspect-[4/3] md:aspect-auto md:h-full mx-auto md:mx-0 w-full md:w-[400px] lg:w-[696px]"
-          src="images/thrid/test.png"
-          format="webp"
+          src="images/thrid/test.webp"
           placeholder
         />
       </div>
       <div
         class="mx-4 md:mx-8 bg-gray-50 space-y-[10px] py-7 px-4 md:py-14 md:px-6 border-2 text-center md:text-start rounded-[20px] border-gray-200"
       >
-        <h4 class="text-textBlue font-bold text-2xl">
+        <h4 class="text-gray-950 font-bold text-2xl">
           {{ $t("thrid.h4.head") }}
         </h4>
         <p class="text-[20px] leading-[30px] text-gray-800 font-medium">

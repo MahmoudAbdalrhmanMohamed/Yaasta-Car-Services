@@ -4,15 +4,15 @@
       ref="navBar"
       class="py-4 px-11 grid grid-cols-12 items-center z-10 rounded-[20px] backdrop-blur-[35px] bg-gray-950"
     >
-      <nuxt-link to="/">
+      <nuxt-link to="/" class="semi:col-span-1 col-span-2">
         <img
           loading="eager"
-          class="w-[55px] semi:col-span-1 h-[40px] col-span-6 transition-all duration-300 hover:scale-110 hover:rotate-12"
+          class="w-[55px] h-[40px] transition-all duration-300 hover:scale-110 hover:rotate-12"
           src="/logo.svg"
           alt="img"
         />
       </nuxt-link>
-      <UiHeaderLargeComponent class="semi:grid hidden col-span-11" />
+      <UiHeaderLargeComponent class="semi:grid hidden md:col-span-11" />
       <UiHeaderSmallComponent
         class="semi:hidden col-span-6 col-start-7 justify-self-end"
       />
