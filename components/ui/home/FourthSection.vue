@@ -1,5 +1,5 @@
 <template>
-  <section class="containerClass text-center my-8">
+  <section class="containerClass text-center my-8 overflow-x-hidden">
     <h5 class="text-2xl md:text-3xl font-bold text-gray-950">
       {{ $t("fourth.head") }}
     </h5>

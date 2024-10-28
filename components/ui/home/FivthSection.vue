@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-gray-50 my-16">
+  <section class="bg-gray-50 my-16 overflow-x-hidden">
     <div
       class="containerClass grid place-items-center md:place-items-start md:grid-cols-2 gap-4 py-8 md:py-16 md:gap-16"
     >

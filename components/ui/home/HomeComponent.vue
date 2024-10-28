@@ -1,6 +1,6 @@
 <template>
   <section
-    class="bg-backgroundHeader py-4 containerClass gap-16 md:gap-0 grid place-items-center md:grid-cols-2"
+    class="bg-backgroundHeader overflow-x-hidden py-4 containerClass gap-16 md:gap-0 grid place-items-center md:grid-cols-2"
   >
     <div
       class="containerClass relative z-10 text-center md:text-start space-y-4 md:space-y-8"
@@ -40,7 +40,11 @@
 
 <script setup>
 const go = () => {
-  window.scrollTo(0, 9999);
+  window.scrollTo({
+    top: 9999,
+    left: 100,
+    behavior: "smooth",
+  });
 };
 useHead({
   link: [

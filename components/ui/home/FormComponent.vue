@@ -1,5 +1,5 @@
 <template>
-  <section class="my-16 containerClass grid md:grid-cols-2 gap-4 md:gap-12">
+  <section class="my-16 overflow-x-hidden containerClass grid md:grid-cols-2 gap-4 md:gap-12">
     <div class="space-y-4">
       <p class="font-bold text-gray-950 md:text-3xl text-2xl">
         {{ $t("contactus.head") }}

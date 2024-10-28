@@ -36,5 +36,5 @@
 }
 
 .router-link-active {
-  @apply border-b ;
+  @apply border-b;
 }

@@ -2,11 +2,11 @@
   <div>
     <UiHomeComponent />
     <DelayHydration>
-      <LazyUiHomeSecondSection class="overflow-x-hidden" />
-      <LazyUiHomeThridSection class="overflow-x-hidden" />
-      <LazyUiHomeFourthSection class="overflow-x-hidden" />
-      <LazyUiHomeFivthSection class="overflow-x-hidden" />
-      <LazyUiHomeFormComponent class="overflow-x-hidden" />
+      <LazyUiHomeSecondSection/>
+      <LazyUiHomeThridSection  />
+      <LazyUiHomeFourthSection  />
+      <LazyUiHomeFivthSection  />
+      <LazyUiHomeFormComponent />
     </DelayHydration>
   </div>
 </template>

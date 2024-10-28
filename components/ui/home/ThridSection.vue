@@ -1,5 +1,5 @@
 <template>
-  <section class="my-16">
+  <section class="my-16 overflow-x-hidden">
     <h3 class="containerClass text-gray-950 font-bold text-2xl text-center">
       {{ $t("thrid.head") }}
     </h3>
