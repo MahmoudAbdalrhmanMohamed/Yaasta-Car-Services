@@ -4,7 +4,7 @@
       {{ $t("thrid.head") }}
     </h3>
     <div
-      class="containerClass grid place-items-center grid-cols-1 md:grid-cols-2 semi:grid-cols-3 gap-4 my-8"
+      class="containerClass grid items-start justify-center grid-cols-1 md:grid-cols-2 semi:grid-cols-3 gap-4 my-8"
     >
       <div class="flex flex-col gap-4 justify-center items-center text-center">
         <div class="relative w-[250px] h-[250px] rounded-full">

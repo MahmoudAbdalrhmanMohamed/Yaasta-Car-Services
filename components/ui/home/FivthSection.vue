@@ -22,7 +22,13 @@
               />
             </div>
           </div>
-          <QrCode text="https://www.megatron-soft.com/en" />
+          <NuxtLink
+            to="https://www.megatron-soft.com/en"
+            title="external link"
+            aria-label="external link"
+          >
+            <QrCode text="https://www.megatron-soft.com/en" />
+          </NuxtLink>
         </div>
       </div>
       <div class="md:hidden grid place-items-center gap-4">
