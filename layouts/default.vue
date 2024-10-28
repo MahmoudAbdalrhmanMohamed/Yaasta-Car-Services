@@ -2,6 +2,8 @@
   <div>
     <UiHeaderComponent></UiHeaderComponent>
     <slot></slot>
-    <footer></footer>
+    <DelayHydration>
+      <LazyUiFooterComponent />
+    </DelayHydration>
   </div>
 </template>

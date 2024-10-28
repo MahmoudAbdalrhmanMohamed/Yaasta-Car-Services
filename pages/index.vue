@@ -7,7 +7,6 @@
       <LazyUiHomeFourthSection />
       <LazyUiHomeFivthSection />
       <LazyUiHomeFormComponent />
-      <LazyUiFooterComponent />
     </DelayHydration>
   </div>
 </template>

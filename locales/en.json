@@ -7,39 +7,90 @@
     "service": "Workshop Owner?"
   },
   "home": {
-    "header": "Your Connection to the Best Car Workshops",
-    "para": "Make car maintenance easier and smarter with our car maintenance app. Find the best nearby workshops, compare prices, and enjoy free tips from our trusted mechanics.",
+    "header": "Connecting You to the Best Auto Repair Shops",
+    "para": "Make car maintenance smarter and easier with the Car Maintenance App. Find the best workshops near you, compare prices, and get free tips from our trusted mechanics.",
     "btn": "Get the App Now"
   },
   "second": {
-    "head": "Having trouble finding a trusted workshop or diagnosing your car's issue?",
-    "para": "Use our car maintenance app for a comprehensive and smart maintenance experience. Find certified nearby workshops, compare prices, and get personalized recommendations. If you have any questions, our smart assistant is ready to answer them all. Download the app now and make car maintenance a smooth and enjoyable experience!"
+    "head": "Having Trouble Finding a Reliable Workshop or Diagnosing Your Car Issue?",
+    "para": "Use the Car Maintenance App for comprehensive and smart repair services. Find certified nearby workshops, compare prices, and get personalized recommendations. If you need assistance, our smart assistant is here to answer all your questions. Download the app now and make car maintenance an enjoyable, reliable experience!"
   },
   "thrid": {
-    "head": "Your time is valuable, so we make car maintenance faster.",
+    "head": "Your Time is Valuable, So We Make Car Maintenance Faster",
     "e1": {
       "head": "Fast and Reliable Solutions for Your Car",
-      "para": "The perfect platform that connects car owners and service providers in one place."
+      "para": "The perfect platform that brings car owners and service providers together in one place."
     },
     "e2": {
-      "head": "Your Smart Assistant, 24/7",
-      "para": "Ready to assist you anytime. Explain your problem, and it will provide you with the best suggested solutions."
+      "head": "Your Smart Assistant Around the Clock",
+      "para": "Ready to assist you anytime; describe your problem, and it will provide you with the best suggested solutions."
     },
     "e3": {
       "head": "Car Solutions at Your Fingertips",
-      "para": "Select your location and the service you need, and we will provide you with a list of the best nearby workshops."
+      "para": "Set your location and the type of service you need, and we’ll provide a list of the best workshops nearby."
     },
     "h4": {
       "head": "Who is Your Smart Assistant?",
-      "para1": "It’s your virtual car expert available around the clock. Using the latest AI technology, our smart assistant can accurately diagnose your car issues. Just describe the problem, and the assistant will offer a range of solutions and help you find the best workshop to repair your car.",
-      "para2": "Our smart assistant improves its understanding of your queries over time, providing more accurate answers. We are continuously working on enhancing our assistant to ensure you have the best experience possible."
+      "para1": "It’s a virtual car expert available 24/7. Using the latest AI technology, our smart assistant can accurately diagnose car issues. Simply describe the problem, and the assistant will offer a range of suggested solutions, helping you choose the best workshop for your repair needs.",
+      "para2": "Our smart assistant continually improves its understanding of your inquiries and provides more accurate answers over time. We are constantly working to enhance the assistant’s capabilities to ensure you have the best experience possible."
     }
   },
-  "lang": "Ar",
+  "fourth": {
+    "head": "Are You a Workshop Owner?",
+    "para": "Turn your workshop into the top choice for drivers, where quality and superior service meet.",
+    "h6": "Comprehensive Experience for All Your Needs:",
+    "h6para": "Alongside the repair and maintenance services your workshop provides, you’ll also enjoy all the features and services available to regular users, all in one platform.",
+    "h6two": "Stand Out in Search Results and Attract More Clients:",
+    "h6twopara": "Subscribe to our packages to be the top choice in search results, gaining more clients and profit. A simple, easy process with guaranteed results. Choose your package and start seeing results immediately.",
+    "h6three": "Create Your Profile and Access a Complete Showcase:",
+    "h6threepara": "Easily upload all your workshop details, including high-quality photos, detailed service descriptions, business hours, location, social media links, and much more."
+  },
+  "fivth": {
+    "head": "Get the Car Services You Need Anytime, Anywhere:",
+    "download": "To Download the App:",
+    "downloadpara": "Scan the QR code to download the app",
+    "download2": "Download the App Now",
+    "download2para": "Access the car services you need anytime, anywhere",
+    "app": "Available on",
+    "appdownload": "Apple Store",
+    "play": "Get it on",
+    "playdownload": "Google Play"
+  },
+  "contactus": {
+    "head": "Contact Us:",
+    "para": "We understand every client has unique needs, so we offer personalized customer service. Don’t hesitate to reach out, and we’ll work with you individually to meet your needs.",
+    "address": {
+      "head": "Address:",
+      "para": "City Name - Area - Street Name - Building Number"
+    },
+    "work": {
+      "head": "Business Hours:",
+      "para": "Saturday to Thursday, 8 AM to 5 PM"
+    },
+    "mail": {
+      "head": "Email:"
+    },
+    "phone": {
+      "head": "Phone:"
+    },
+    "form": {
+      "name": "Your Name",
+      "mail": "Email",
+      "head": "Write Your Message",
+      "phone": "Phone Number",
+      "message": "Write your message/question here",
+      "submit": "Submit"
+    }
+  },
+  "lang": "En",
   "seoMega": {
     "home": {
-      "title": "Your Trusted Car Maintenance App - Your Comprehensive Service Platform",
-      "description": "Our car maintenance app makes it easy to access top workshops, compare prices, and benefit from expert mechanic tips, all in one place."
+      "title": "Car Maintenance App - Your All-in-One Platform for Car Services",
+      "description": "The Car Maintenance App makes it easy to find top repair shops, compare prices, and benefit from trusted mechanic tips, all in one place."
     }
-  }
+  },
+  "footer": {
+    "para": "Now with our app, your workshop is in your pocket: your comprehensive center for car maintenance. Take advantage of a vast database of workshops and mechanics, and get free advice from our experts."
+  },
+  "dir": "md:-translate-x-full"
 }

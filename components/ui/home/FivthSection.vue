@@ -5,18 +5,19 @@
     >
       <div class="hidden text-gray-950 md:flex flex-col gap-4 justify-center">
         <p class="font-bold text-2xl">
-          احصل على خدمات السيارات التي تحتاجها في أي وقت وفي أي مكان:
+          {{ $t("fivth.head") }}
         </p>
         <div class="bg-white rounded shadow-xl p-4 w-fit flex gap-4">
           <div>
-            <p class="font-bold text-2xl">لتحميل التطبيق:</p>
+            <p class="font-bold text-2xl">{{ $t("fivth.download") }}</p>
             <div class="flex gap-4 items-center my-4">
               <p class="text-gray-800 font-medium text-lg">
-                اسحب الكاميرا على الرمز لتنزيل التطبيق
+                {{ $t("fivth.downloadpara") }}
               </p>
               <Icon
                 name="streamline:interface-arrows-left-arrow-keyboard-left"
                 class="text-black"
+                :class="locale === 'en' ? 'rotate-180' : ''"
                 size="1.5rem"
               />
             </div>
@@ -25,17 +26,18 @@
         </div>
       </div>
       <div class="md:hidden grid place-items-center gap-4">
-        <p class="font-bold text-2xl text-gray-950">حمل التطبيق الآن</p>
+        {{ $t("fivth.download2") }}
+        <p class="font-bold text-2xl text-gray-950"></p>
         <p class="text-gray-600 font-medium text-base my-4">
-          احصل على خدمات السيارات التي تحتاجها في أي وقت وفي أي مكان
+          {{ $t("fivth.download2para") }}
         </p>
         <div
           class="w-60 my-4 bg-black cursor-pointer select-none active:bg-textBlue transition-all duration-300 flex items-center justify-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
         >
           <div>
-            <p class="text-[15px] leading-[15px]">Download on the</p>
+            <p class="text-[15px] leading-[15px]">{{ $t("fivth.app") }}</p>
             <p class="text-3xl -mt-1 leading-[30px] tracking-[-0.78px]">
-              App Store
+              {{ $t("fivth.appdownload") }}
             </p>
           </div>
           <Icon name="mdi:apple" size="2rem" />
@@ -44,9 +46,9 @@
           class="w-60 my-4 justify-center bg-black cursor-pointer select-none active:bg-textBlue transition-all duration-300 flex items-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
         >
           <div>
-            <p class="text-[15px] leading-[15px]">GET IT ON</p>
+            <p class="text-[15px] leading-[15px]">{{ $t("fivth.play") }}</p>
             <p class="text-3xl -mt-1 leading-[30px] tracking-[-0.78px]">
-              Google Play
+              {{ $t("fivth.playdownload") }}
             </p>
           </div>
           <Icon name="logos:google-play-icon" size="2rem" />
@@ -79,3 +81,7 @@
     </div>
   </section>
 </template>
+
+<script setup>
+const { locale } = useI18n();
+</script>

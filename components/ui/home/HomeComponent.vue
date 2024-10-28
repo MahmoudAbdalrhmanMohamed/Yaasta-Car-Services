@@ -30,7 +30,8 @@
       muted
       loop
       @click="go"
-      class="w-32 z-10 top-[16rem] -translate-x-1/2 md:-translate-x-0 md:top-auto left-1/2 absolute rotate-90 bottom-0 cursor-pointer"
+      :class="$t('dir')"
+      class="w-32 z-10 top-[16rem] -translate-x-1/2 md:top-auto left-1/2 absolute rotate-90 bottom-0 cursor-pointer"
     >
       no support
     </video>
@@ -45,18 +46,15 @@ useHead({
   link: [
     {
       rel: "preload",
-      as: "image",
       href: "/images/home/photo.webp",
+      as: "image",
       fetchpriority: "high",
       type: "image/webp",
     },
-
     {
-      rel: "preload",
-      fetchpriority: "high",
+      rel: "prefetch",
       href: "/images/home/arrow.webm",
       type: "video/webm",
-      as: "video",
     },
   ],
 });

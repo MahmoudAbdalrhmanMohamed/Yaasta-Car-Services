@@ -1,11 +1,10 @@
 <template>
   <section class="containerClass text-center my-8">
     <h5 class="text-2xl md:text-3xl font-bold text-textBlue">
-      أما اذا كنت صاحب ورشة صيانة
+      {{ $t("fourth.head") }}
     </h5>
     <p class="text-base md:text-xl font-medium text-gray-600">
-      حول ورشتك إلى الوجهة الأولى لاختيار سائقي السيارات، حيث الجودة والخدمة
-      الفائقة يتلاقيان.
+      {{ $t("fourth.para") }}
     </p>
     <div class="relative">
       <div class="relative">
@@ -38,34 +37,25 @@
         <div
           class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 space-y-4 right-[15%] top-[5%]"
         >
-          <h6 class="font-bold text-lg">تجربة شاملة لكافة احتياجاتك:</h6>
+          <h6 class="font-bold text-lg">{{ $t("fourth.h6") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">
-            بجانب كل ما تقدمه ورشة العمل من خدمات صيانة وإصلاح، ستستمتع ايضا بكل
-            المميزات والخدمات التي لدي المستخدم العادي أيضا في منصة واحدة
+            {{ $t("fourth.h6para") }}
           </p>
         </div>
         <div
           class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 right-[4%] bottom-4"
         >
-          <h6 class="font-bold text-lg">
-            كن الأبرز في نتائج البحث واجذب المزيد من العملاء:
-          </h6>
+          <h6 class="font-bold text-lg">{{ $t("fourth.h6two") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">
-            الاشتراك في باقاتنا لتصبح الأبرز في نتائج البحث وتجني عملاء وربح
-            أكثر. عملية بسيطة وسهلة، نتائج مضمونة. اختر الباقة المناسبة لك وابدأ
-            في رؤية النتائج فورًا.
+            {{ $t("fourth.h6twopara") }}
           </p>
         </div>
         <div
           class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 left-[15%] bottom-0"
         >
-          <h6 class="font-bold text-lg">
-            أنشئ حسابك الخاص واحصل على منصة عرض متكاملة:
-          </h6>
+          <h6 class="font-bold text-lg">{{ $t("fourth.h6three") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">
-            قم برفع جميع بيانات ورشة عملك بكل سهولة، بما في ذلك صور عالية
-            الجودة، وصف تفصيلي للخدمات، مواعيد العمل، الموقع الجغرافي، روابط
-            حساباتك على وسائل التواصل الاجتماعي، وأكثر من ذلك بكثير.
+            {{ $t("fourth.h6threepara") }}
           </p>
         </div>
       </div>
