@@ -118,10 +118,9 @@
       class="absolute bg-gray-950 z-10 hidden md:inline-block top-0 left-0 w-full h-24"
     ></div>
     <NuxtImg
-      src="images/footer/2.png"
+      src="/images/footer/2.webp"
       placeholder
       loading="lazy"
-      format="webp"
       alt="img"
       class="absolute bg-gray-950 z-10 md:hidden inline-block top-0 left-0 w-full h-16"
     />
