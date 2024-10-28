@@ -1,6 +1,6 @@
 <template>
   <section
-    class="bg-backgroundHeader overflow-x-hidden py-4 containerClass gap-16 md:gap-0 grid place-items-center md:grid-cols-2"
+    class="bg-backgroundHeader overflow-x-hidden py-4 containerClass gap-32 md:gap-0 grid place-items-center md:grid-cols-2"
   >
     <div
       class="containerClass relative z-10 text-center md:text-start space-y-4 md:space-y-8"
@@ -12,7 +12,7 @@
         {{ $t("home.para") }}
       </p>
       <div
-        class="border transition-all duration-300 hover:border-transparent hover:bg-greenColor hover:text-white cursor-pointer mx-auto md:mx-0 text-gray-950 text-base font-semibold border-db rounded-lg bg-gray-50 py-[10px] px-8 w-fit"
+        class="border relative z-30 transition-all duration-300 hover:border-transparent hover:bg-greenColor hover:text-white cursor-pointer mx-auto md:mx-0 text-gray-950 text-base font-semibold border-db rounded-lg bg-gray-50 py-[10px] px-8 w-fit"
       >
         {{ $t("home.btn") }}
       </div>
@@ -31,7 +31,7 @@
       loop
       @click="go"
       :class="$t('dir')"
-      class="w-32 z-10 bottom-1/2 translate-y-[150%] md:translate-y-0 -translate-x-1/2 md:top-auto left-1/2 absolute rotate-90 md:bottom-0 cursor-pointer"
+      class="w-32 h-fit z-10 bottom-1/2 translate-y-[200%] sm:translate-y-[150%] md:translate-y-0 -translate-x-1/2 md:top-auto left-1/2 absolute rotate-90 md:bottom-0 cursor-pointer"
     >
       no support
     </video>
