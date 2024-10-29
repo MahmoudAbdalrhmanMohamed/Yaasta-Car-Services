@@ -1,15 +1,15 @@
 <template>
-  <section class="containerClass text-center my-8 overflow-x-hidden">
+  <section class="containerClass text-center my-8 overflow-hidden">
     <h5 class="text-2xl md:text-3xl font-bold text-gray-950">
       {{ $t("fourth.head") }}
     </h5>
     <p class="text-base md:text-xl font-medium text-gray-600">
       {{ $t("fourth.para") }}
     </p>
-    <div class="relative">
+    <div class="relative overflow-hidden">
       <div class="relative">
         <svg
-          class="w-full h-full relative right-[10%]"
+          class="w-full my-6 h-full relative right-[10%]"
           viewBox="0 0 1111 848"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -27,12 +27,12 @@
           format="webp"
           loading="lazy"
           placeholder
-          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[244px] h-[325px] md:w-[388px] md:h-[517px]"
+          class="absolute my-4 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[244px] h-[325px] md:w-[388px] md:h-[517px]"
           alt="img"
         />
       </div>
       <div
-        class="lg:absolute lg:top-0 lg:w-full lg:h-full my-8 flex flex-col items-center justify-center gap-8 lg:block text-gray-950"
+        class="lg:absolute lg:top-0 lg:w-full lg:h-full mt-16 mb-4 flex flex-col items-center justify-center gap-8 lg:block text-gray-950"
       >
         <div
           class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 space-y-4 right-[15%] top-[5%]"
@@ -43,7 +43,7 @@
           </p>
         </div>
         <div
-          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 right-[4%] bottom-4"
+          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 right-[4%] bottom-20"
         >
           <h6 class="font-bold text-lg">{{ $t("fourth.h6two") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">
@@ -51,7 +51,7 @@
           </p>
         </div>
         <div
-          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 left-[15%] bottom-0"
+          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 lg:max-w-[22rem] space-y-4 left-[15%] bottom-20"
         >
           <h6 class="font-bold text-lg">{{ $t("fourth.h6three") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">

@@ -83,7 +83,7 @@
         />
       </div>
       <div
-        class="mx-4 md:mx-8 bg-gray-50 space-y-[10px] py-7 px-4 md:py-14 md:px-6 border-2 text-center md:text-start rounded-[20px] border-gray-200"
+        class="h-fit self-center mx-4 md:mx-8 bg-gray-50 space-y-[10px] py-7 px-4 md:py-14 md:px-6 border-2 text-center md:text-start rounded-[20px] border-gray-200"
       >
         <h4 class="text-gray-950 font-bold text-2xl">
           {{ $t("thrid.h4.head") }}
