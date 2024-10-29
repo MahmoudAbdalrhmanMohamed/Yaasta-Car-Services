@@ -32,7 +32,7 @@
 }
 
 .containerClass {
-  @apply px-4 md:px-8;
+  @apply px-6 md:px-16;
 }
 
 .router-link-active {

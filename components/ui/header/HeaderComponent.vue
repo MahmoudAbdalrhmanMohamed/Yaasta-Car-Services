@@ -1,5 +1,5 @@
 <template>
-  <header class="px-4 md:px-8 pt-6 sticky top-4 z-40">
+  <header class="containerClass pt-6 sticky top-4 z-40">
     <nav
       ref="navBar"
       class="py-4 px-11 grid grid-cols-12 items-center z-10 rounded-[20px] backdrop-blur-[35px] bg-gray-950"
@@ -12,9 +12,9 @@
           alt="img"
         />
       </nuxt-link>
-      <UiHeaderLargeComponent class="semi:grid hidden md:col-span-11" />
+      <UiHeaderLargeComponent class="lg:grid hidden lg:col-span-11" />
       <UiHeaderSmallComponent
-        class="semi:hidden col-span-6 col-start-7 justify-self-end"
+        class="lg:hidden col-span-6 col-start-7 justify-self-end"
       />
     </nav>
   </header>
@@ -47,3 +47,13 @@ useHead({
   ],
 });
 </script>
+<!-- /* https://lottiefiles.com/animations/car-inspection-567-rgZKj4BXYu */
+
+position: absolute;
+width: 234.38px;
+height: 234.38px;
+left: calc(50% - 234.38px/2 + 5.47px);
+top: 0px;
+
+background: url(.png);
+ -->

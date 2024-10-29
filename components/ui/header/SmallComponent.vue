@@ -2,7 +2,7 @@
   <div class="overflow-hidden">
     <transition name="menu">
       <Icon
-        name="mdi:format-list-bulleted"
+        name="material-symbols:format-list-bulleted"
         size="2rem"
         class="cursor-pointer rotate-180 text-gray-50"
         @click="test"
@@ -82,7 +82,7 @@
         </ul>
       </transition>
       <Icon
-        name="mdi:close"
+        name="material-symbols:close-rounded"
         size="2rem"
         :class="locale === 'ar' ? 'left-4' : 'right-4'"
         class="cursor-pointer my-auto text-white hover:text-greenColor focus:text-greenColor active:text-greenColor transition-all duration-300 hover:scale-110 active:scale-110 focus:scale-110 z-[60] absolute top-4"
