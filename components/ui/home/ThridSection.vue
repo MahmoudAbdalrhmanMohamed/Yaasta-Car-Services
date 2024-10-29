@@ -8,10 +8,10 @@
     >
       <div class="flex flex-col gap-4 justify-center items-center text-center">
         <div class="relative w-[250px] h-[250px] rounded-full">
-          <div class="absolute w-full h-full rounded-full bg-gray-300"></div>
+          <div class="absolute w-full h-full rounded-full bg-gray-100"></div>
           <video
             src="/images/thrid/car.webm"
-            class="w-[250px] aspect-square relative z-10"
+            class="w-full aspect-square relative z-10"
             autoplay
             muted
             playsinline
@@ -29,15 +29,19 @@
         </div>
       </div>
       <div class="flex flex-col gap-4 justify-center items-center text-center">
-        <video
-          src="/images/thrid/map.webm"
-          class="w-[250px] aspect-square rounded-full"
-          autoplay
-          muted
-          playsinline
-          loop
-          preload="none"
-        ></video>
+        <div class="relative w-[250px] h-[250px] rounded-full">
+          <div class="absolute -z-10 w-full h-full rounded-full bg-gray-100"></div>
+          <video
+            src="/images/thrid/map.webm"
+            class="w-full aspect-square rounded-full"
+            autoplay
+            muted
+            playsinline
+            loop
+            preload="none"
+          ></video>
+        </div>
+
         <div class="space-y-2">
           <p class="text-gray-950 font-bold text-lg">
             {{ $t("thrid.e3.head") }}
@@ -51,10 +55,10 @@
         class="md:row-span-2 semi:row-span-1 justify-self-center flex flex-col gap-4 justify-center items-center text-center"
       >
         <div class="relative w-[250px] h-[250px] rounded-full">
-          <div class="absolute w-full h-full rounded-full bg-gray-300"></div>
+          <div class="absolute w-full h-full rounded-full bg-gray-100"></div>
           <video
             src="/images/thrid/ai.webm"
-            class="w-[250px] aspect-square relative z-10"
+            class="w-full aspect-square relative z-10"
             autoplay
             muted
             playsinline
