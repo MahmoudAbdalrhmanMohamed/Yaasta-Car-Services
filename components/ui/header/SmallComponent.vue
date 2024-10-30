@@ -2,7 +2,7 @@
   <div class="overflow-hidden">
     <transition name="menu">
       <svg
-        @click="test"
+        @click="toggleMenu"
         v-if="!show"
         class="cursor-pointer rotate-180 text-gray-50"
         xmlns="http://www.w3.org/2000/svg"
@@ -25,55 +25,30 @@
         >
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
-            @click="
-              show = !show;
-              hidden = 'overflow-y-auto';
-            "
+            @click="toggleMenu"
           >
             <nuxt-link :to="localePath('/')">{{ $t("header.home") }}</nuxt-link>
           </li>
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
-            @click="
-              show = !show;
-              hidden = 'overflow-y-auto';
-            "
+            @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/')">{{
-              $t("header.download")
-            }}</nuxt-link>
+            <nuxt-link :to="localePath('/')">{{ $t("header.download") }}</nuxt-link>
           </li>
           <li
             class="hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor hover:scale-110 active:scale-110 focus:scale-110"
-            @click="
-              show = !show;
-              hidden = 'overflow-y-auto';
-            "
+            @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/contact-us')">{{
-              $t("header.contact")
-            }}</nuxt-link>
+            <nuxt-link :to="localePath('/contact-us')">{{ $t("header.contact") }}</nuxt-link>
           </li>
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
-            @click="
-              show = !show;
-              hidden = 'overflow-y-auto';
-            "
+            @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/about-us')">{{
-              $t("header.about")
-            }}</nuxt-link>
+            <nuxt-link :to="localePath('/about-us')">{{ $t("header.about") }}</nuxt-link>
           </li>
-          <li
-            @click="
-              show = !show;
-              hidden = 'overflow-y-auto';
-            "
-          >
-            <div
-              class="flex flex-col items-center gap-4 col-span-2 col-start-11 justify-self-end"
-            >
+          <li @click="toggleMenu">
+            <div class="flex flex-col items-center gap-4 col-span-2 col-start-11 justify-self-end">
               <div
                 class="hover:scale-110 bg-gray-800 transition-all duration-300 hover:bg-greenColor cursor-pointer hover:border-transparent hover:text-white border-[0.5px] border-gray-200 rounded-xl py-3 px-6"
               >
@@ -105,17 +80,11 @@
         size="2rem"
         :class="locale === 'ar' ? 'left-4' : 'right-4'"
         class="cursor-pointer my-auto text-white hover:text-greenColor focus:text-greenColor active:text-greenColor transition-all duration-300 hover:scale-110 active:scale-110 focus:scale-110 z-[60] absolute top-4"
-        @click="
-          show = !show;
-          hidden = 'overflow-y-auto';
-        "
+        @click="toggleMenu"
         v-if="show"
       />
       <div
-        @click="
-          show = !show;
-          hidden = 'overflow-y-auto';
-        "
+        @click="toggleMenu"
         v-if="show"
         class="bg-[rgba(0,0,0,0.5)] min-h-full top-0 min-w-full absolute z-50 cursor-pointer backdrop-blur"
       ></div>
@@ -124,21 +93,38 @@
 </template>
 
 <script setup>
+import { ref, watch } from 'vue'; // Import necessary from Vue
 const { locale } = useI18n();
 const localePath = useLocalePath();
 const switchLocale = useSwitchLocalePath();
-const test = () => {
+const show = ref(false);
+
+// Toggle menu and overflow class
+const toggleMenu = () => {
   show.value = !show.value;
-  hidden.value = "overflow-y-hidden";
-  window.scrollTo(0, 0);
+  if (show.value) {
+    document.body.classList.add("overflow-x-hidden", "overflow-y-hidden");
+    window.scrollTo(0, 0);
+  } else {
+    document.body.classList.remove("overflow-x-hidden", "overflow-y-hidden");
+    document.body.classList.add("overflow-y-auto");
+  }
 };
 
-const show = ref(false);
-const hidden = ref("overflow-y-auto");
+// Watch the show variable to update body classes
+watch(show, (newValue) => {
+  if (newValue) {
+    document.body.classList.add("overflow-x-hidden", "overflow-y-hidden");
+    document.body.classList.remove("overflow-y-auto");
+  } else {
+    document.body.classList.remove("overflow-x-hidden", "overflow-y-hidden");
+    document.body.classList.add("overflow-y-auto");
+  }
+});
 
 useHead({
   bodyAttrs: {
-    class: hidden,
+    class: "overflow-y-auto", // Default class for body
   },
 });
 </script>
@@ -161,12 +147,9 @@ useHead({
   transition: 1s;
 }
 
-html[lang="ar"] .fade-enter-from,
-html[lang="ar"] .fade-leave-to {
-  transform: translateX(-100px);
-}
-html[lang="en"] .fade-enter-from,
-html[lang="en"] .fade-leave-to {
+.fade-enter-from,
+.fade-leave-to {
   transform: translateX(100px);
 }
+
 </style>

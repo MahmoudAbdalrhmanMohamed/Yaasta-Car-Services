@@ -12,9 +12,6 @@
 useHead({
   bodyAttrs: {
     class: ["overflow-x-hidden", "font-Cairo", "scroll-smooth"],
-    style: {
-      "scroll-behavior": "smooth",
-    },
   },
 });
 </script>
@@ -33,8 +30,5 @@ useHead({
 .page-leave-from {
   filter: blur(0);
   transform: translateX(0);
-}
-body {
-  scroll-behavior: smooth;
 }
 </style>
