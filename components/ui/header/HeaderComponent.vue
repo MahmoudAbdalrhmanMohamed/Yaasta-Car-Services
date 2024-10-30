@@ -1,5 +1,5 @@
 <template>
-  <header class="containerClass pt-6 sticky top-4 z-40">
+  <header class="containerClass pt-6 sticky top-1 z-40">
     <nav
       ref="navBar"
       class="py-4 px-11 grid grid-cols-12 items-center z-10 rounded-[20px] backdrop-blur-[35px] bg-gray-950"
