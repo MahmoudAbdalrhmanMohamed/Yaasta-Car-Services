@@ -21,7 +21,7 @@
         <ul
           v-if="show"
           :class="locale === 'ar' ? 'left-0' : 'right-0'"
-          class="overflow-hidden font-bold bg-backgroundHeader top-0 z-[60] *:transition justify-evenly text-[24px] items-center *:duration-300 *:w-fit fixed min-h-full min-w-[70vw] flex flex-col text-white"
+          class="overflow-hidden font-bold px-6 bg-backgroundHeader top-0 z-[60] *:transition justify-evenly text-[24px] items-center *:duration-300 *:w-fit fixed min-h-full min-w-[70vw] flex flex-col text-white"
         >
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"

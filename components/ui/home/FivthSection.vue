@@ -53,7 +53,10 @@
           </div>
           <Icon name="mdi:apple" size="2rem" />
         </div>
-        <div
+        <NuxtLink
+          target="_blank"
+          to="https://play.google.com/store/apps/details?id=com.yasta.yasta&hl=en-US&ah=z6HXkTn_WarDdbby-Xs1ssneqQ8"
+          external
           class="w-60 my-4 justify-center bg-black cursor-pointer select-none active:bg-greenColor transition-all duration-300 flex items-center gap-2 font-medium text-white shadow-shadowCustom rounded-xl border-[1.67px] px-3 py-2 border-a6"
         >
           <div>
@@ -63,7 +66,7 @@
             </p>
           </div>
           <Icon name="logos:google-play-icon" size="2rem" />
-        </div>
+        </NuxtLink>
       </div>
       <div class="relative">
         <svg

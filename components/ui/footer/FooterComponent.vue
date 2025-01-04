@@ -4,7 +4,7 @@
       <div
         class="containerClass text-center text-gray-50 rounded-tr grid place-items-center"
       >
-        <div class="flex gap-2 items-center">
+        <NuxtLink :to="localPath('/')" class="flex gap-2 items-center">
           <p>Yastaa</p>
           <NuxtImg
             src="logoWhite.webp"
@@ -13,7 +13,7 @@
             alt="img"
             class="w-8 h-8 rounded-xl shadow-lg active:rotate-12 focus:rotate-12 hover:rotate-12 transition-all duration-300"
           />
-        </div>
+        </NuxtLink>
         <div
           class="my-4 flex flex-col md:flex-row gap-4 items-center flex-wrap font-medium text-base capitalize"
         >
