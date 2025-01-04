@@ -21,7 +21,7 @@
         <ul
           v-if="show"
           :class="locale === 'ar' ? 'left-0' : 'right-0'"
-          class="overflow-hidden font-bold bg-backgroundHeader top-0 z-[60] *:transition justify-evenly text-[24px] items-center *:duration-300 *:w-fit absolute min-h-full min-w-[70vw] flex flex-col text-white"
+          class="overflow-hidden font-bold bg-backgroundHeader top-0 z-[60] *:transition justify-evenly text-[24px] items-center *:duration-300 *:w-fit fixed min-h-full min-w-[70vw] flex flex-col text-white"
         >
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
@@ -95,7 +95,7 @@
       <div
         @click="toggleMenu"
         v-if="show"
-        class="bg-[rgba(0,0,0,0.5)] min-h-full top-0 min-w-full absolute z-50 cursor-pointer backdrop-blur"
+        class="bg-[rgba(0,0,0,0.5)] min-h-full top-0 min-w-full fixed z-50 cursor-pointer backdrop-blur"
       ></div>
     </teleport>
   </div>
@@ -113,7 +113,7 @@ const toggleMenu = () => {
   show.value = !show.value;
   if (show.value) {
     document.body.classList.add("overflow-x-hidden", "overflow-y-hidden");
-    window.scrollTo(0, 0);
+    // window.scrollTo(0, 0);
   } else {
     document.body.classList.remove("overflow-x-hidden", "overflow-y-hidden");
     document.body.classList.add("overflow-y-auto");
