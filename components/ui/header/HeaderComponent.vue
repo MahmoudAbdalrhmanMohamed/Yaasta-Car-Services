@@ -7,8 +7,8 @@
       <nuxt-link to="/" class="semi:col-span-1 col-span-2">
         <img
           loading="eager"
-          class="w-[55px] h-[40px] transition-all duration-300 hover:scale-110 hover:rotate-12"
-          src="/logo.svg"
+          class="w-[55px] rounded-lg h-[40px] transition-all duration-300 hover:scale-110 hover:rotate-12"
+          src="/logoWhite.webp"
           alt="img"
         />
       </nuxt-link>

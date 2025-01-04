@@ -11,11 +11,12 @@
       <p class="font-medium text-db md:text-xl text-base">
         {{ $t("home.para") }}
       </p>
-      <div
-        class="border relative z-30 transition-all duration-300 hover:border-transparent hover:bg-greenColor hover:text-white cursor-pointer mx-auto md:mx-0 text-gray-950 text-base font-semibold border-db rounded-lg bg-gray-50 py-[10px] px-8 w-fit"
+      <NuxtLink
+        :to="localePath('/#download')"
+        class="border relative z-30 block transition-all duration-300 hover:border-transparent hover:bg-greenColor hover:text-white cursor-pointer mx-auto md:mx-0 text-gray-950 text-base font-semibold border-db rounded-lg bg-gray-50 py-[10px] px-8 w-fit"
       >
         {{ $t("home.btn") }}
-      </div>
+      </NuxtLink>
     </div>
     <img src="/images/home/photo.webp" loading="eager" alt="img" />
 
@@ -39,6 +40,8 @@
 </template>
 
 <script setup>
+const localePath = useLocalePath();
+
 const go = () => {
   window.scrollTo({
     top: 9999,

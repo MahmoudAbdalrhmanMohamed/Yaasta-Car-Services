@@ -1,5 +1,5 @@
 <template>
-  <section class="containerClass text-center my-8 overflow-hidden">
+  <section id="workshop" class="containerClass text-center my-8 overflow-hidden">
     <h5 class="text-2xl md:text-3xl font-bold text-gray-950">
       {{ $t("fourth.head") }}
     </h5>
@@ -35,7 +35,8 @@
         class="lg:absolute lg:top-0 lg:w-full lg:h-full mt-16 mb-4 flex flex-col items-center justify-center gap-8 lg:block text-gray-950"
       >
         <div
-          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 space-y-4 right-[15%] top-[5%]"
+          :class="locale === 'ar' ? 'right-[15%] top-[5%]' : 'right-[12%] top-0'"
+          class="bg-white rounded-[20px] py-8 px-6 w-fit border border-e6 shadow-shadowCustom lg:absolute max-w-96 space-y-4 "
         >
           <h6 class="font-bold text-lg">{{ $t("fourth.h6") }}</h6>
           <p class="text-base text-gray-800 font-medium md:leading-7">
@@ -62,3 +63,7 @@
     </div>
   </section>
 </template>
+
+<script setup>
+const { locale } = useI18n();
+</script>

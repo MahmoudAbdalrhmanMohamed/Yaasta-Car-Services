@@ -1,5 +1,6 @@
 <template>
   <section
+    id="about"
     class="shadow-b-xl overflow-hidden flex flex-col-reverse md:grid md:grid-cols-2 containerClass gap-8 my-8"
   >
     <div class="relative h-[255px] md:h-[500px] grid place-items-center">

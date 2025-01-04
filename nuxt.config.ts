@@ -14,10 +14,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       link: [
-        { rel: "icon", type: "image/svg+xml", href: "/logo.svg" },
+        { rel: "icon", type: "image/webp", href: "/logoWhite.webp" },
         {
           rel: "apple-touch-icon",
-          href: "/logo.svg",
+          href: "/logoWhite.webp",
         },
       ],
     },
@@ -61,5 +61,9 @@ export default defineNuxtConfig({
 
   htmlValidator: {
     usePrettier: true,
+  },
+
+  devServer: {
+    port: 7895,
   },
 });

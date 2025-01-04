@@ -7,7 +7,7 @@
         <div class="flex gap-2 items-center">
           <p>Yastaa</p>
           <NuxtImg
-            src="logo.svg"
+            src="logoWhite.webp"
             placeholder
             loading="lazy"
             alt="img"
@@ -25,7 +25,7 @@
           >
           <hr class="w-[2px] h-6 hidden md:inline-block bg-db rounded-2xl" />
           <NuxtLink
-            :to="localPath('/')"
+            :to="localPath('/#download')"
             class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
             >{{ $t("header.download") }}</NuxtLink
           >
@@ -37,7 +37,7 @@
           >
           <hr class="w-[2px] h-6 hidden md:inline-block bg-db rounded-2xl" />
           <NuxtLink
-            :to="localPath('/about-us')"
+            :to="localePath('/#about')"
             class="pb-1 hover:scale-110 active:scale-110 transition-all duration-300 hover:text-greenColor active:text-greenColor hover:border-b-greenColor active:border-b-greenColor"
             >{{ $t("header.about") }}</NuxtLink
           >

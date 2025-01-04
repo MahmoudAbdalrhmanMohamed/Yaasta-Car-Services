@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-gray-50 my-16 overflow-x-hidden">
+  <section id="download" class="bg-gray-50 my-16 overflow-x-hidden">
     <div
       class="containerClass grid place-items-center md:place-items-start md:grid-cols-2 gap-4 py-8 md:py-16 md:gap-16"
     >
@@ -23,11 +23,15 @@
             </div>
           </div>
           <NuxtLink
-            to="https://www.megatron-soft.com/en"
+            to="https://play.google.com/store/apps/details?id=com.yasta.yasta&hl=en-US&ah=z6HXkTn_WarDdbby-Xs1ssneqQ8"
             title="external link"
+            external
+            target="_blank"
             aria-label="external link"
           >
-            <QrCode text="https://www.megatron-soft.com/en" />
+            <QrCode
+              text="https://play.google.com/store/apps/details?id=com.yasta.yasta&hl=en-US&ah=z6HXkTn_WarDdbby-Xs1ssneqQ8"
+            />
           </NuxtLink>
         </div>
       </div>

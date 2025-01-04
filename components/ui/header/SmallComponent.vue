@@ -33,27 +33,36 @@
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
             @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/')">{{ $t("header.download") }}</nuxt-link>
+            <nuxt-link :to="localePath('/#download')">{{
+              $t("header.download")
+            }}</nuxt-link>
           </li>
           <li
             class="hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor hover:scale-110 active:scale-110 focus:scale-110"
             @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/contact-us')">{{ $t("header.contact") }}</nuxt-link>
+            <nuxt-link :to="localePath('/contact-us')">{{
+              $t("header.contact")
+            }}</nuxt-link>
           </li>
           <li
             class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
             @click="toggleMenu"
           >
-            <nuxt-link :to="localePath('/about-us')">{{ $t("header.about") }}</nuxt-link>
+            <nuxt-link :to="localePath('/#about')">{{
+              $t("header.about")
+            }}</nuxt-link>
           </li>
           <li @click="toggleMenu">
-            <div class="flex flex-col items-center gap-4 col-span-2 col-start-11 justify-self-end">
-              <div
+            <div
+              class="flex flex-col items-center gap-4 col-span-2 col-start-11 justify-self-end"
+            >
+              <NuxtLink
+                :to="localePath('/#workshop')"
                 class="hover:scale-110 bg-gray-800 transition-all duration-300 hover:bg-greenColor cursor-pointer hover:border-transparent hover:text-white border-[0.5px] border-gray-200 rounded-xl py-3 px-6"
               >
                 {{ $t("header.service") }}
-              </div>
+              </NuxtLink>
               <NuxtLink
                 class="hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor flex items-center gap-1 text-gray-50 transition-all duration-300 hover:scale-110 hover:rotate-12"
                 :to="switchLocale(locale === 'ar' ? 'en' : 'ar')"
@@ -93,7 +102,7 @@
 </template>
 
 <script setup>
-import { ref, watch } from 'vue'; // Import necessary from Vue
+import { ref, watch } from "vue"; // Import necessary from Vue
 const { locale } = useI18n();
 const localePath = useLocalePath();
 const switchLocale = useSwitchLocalePath();
@@ -151,5 +160,4 @@ useHead({
 .fade-leave-to {
   transform: translateX(100px);
 }
-
 </style>
