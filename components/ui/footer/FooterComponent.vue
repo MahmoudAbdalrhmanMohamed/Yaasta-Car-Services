@@ -45,6 +45,11 @@
         <p class="text-db font-medium text-base py-4 max-w-[40rem]">
           {{ $t("footer.para") }}
         </p>
+        <NuxtLink
+          to="https://www.megatron-soft.com/en"
+          aria-label="link"
+          class="transition-all duration-300 hover:border-b-white border-b-transparent border-b"
+        >{{ $t('Made By Megatron') }}</NuxtLink>
       </div>
       <div
         class="flex gap-2 md:gap-4 items-center"
