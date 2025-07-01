@@ -53,6 +53,14 @@
               $t("header.about")
             }}</nuxt-link>
           </li>
+          <li
+            class="hover:scale-110 active:scale-110 focus:scale-110 hover:text-greenColor hover:border-b-greenColor active:text-greenColor focus:border-b-greenColor active:border-b-greenColor"
+            @click="toggleMenu"
+          >
+            <nuxt-link :to="localePath('/Privacy-policy')">{{
+              $t("Privacy-policy")
+            }}</nuxt-link>
+          </li>
           <li @click="toggleMenu">
             <div
               class="flex flex-col items-center gap-4 col-span-2 col-start-11 justify-self-end"

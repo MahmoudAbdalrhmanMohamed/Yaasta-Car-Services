@@ -98,6 +98,10 @@
   },
   "lang": "Ar",
   "seoMega": {
+    "privacy": {
+      "title": "YAASTA Privacy Policy - How We Protect Your Data",
+      "description": "Learn how YAASTA collects, uses, and protects your personal information in our comprehensive Privacy Policy."
+    },
     "home": {
       "title": "Your Car Maintenance App - Your Comprehensive Platform for Maintenance Services",
       "description": "Your Car Maintenance App makes it easy for you to access the best repair workshops, compare prices, and benefit from reliable mechanic advice, all in one place."
@@ -107,5 +111,6 @@
     "para": "Now with our app, your workshop is in your pocket: your comprehensive center for car maintenance. Benefit from a vast database of workshops and mechanics, and get free tips from our experts."
   },
   "dir": "md:-translate-x-full",
-  "Made By Megatron": "Made By Megatron"
+  "Made By Megatron": "Made By Megatron",
+  "Privacy-policy": "Privacy Policy"
 }
