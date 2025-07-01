@@ -1,5 +1,5 @@
 <template>
-  <div class="privacy-policy -mt-28">
+  <div class="privacy-policy -mt-28" style="direction: ltr">
     <div class="policy-container">
       <h1 class="policy-title">Privacy Policy</h1>
 
