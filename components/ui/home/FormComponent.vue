@@ -206,7 +206,7 @@ const submit = async (_, { resetForm }) => {
   try {
     const response = await submitFormToAPI(FormData);
 
-    if (response.ok) {
+    if (response) {
       // Show success message from backend or default
       showSuccess.value = true;
       errorMessage.value =
@@ -257,7 +257,7 @@ const submit = async (_, { resetForm }) => {
 };
 
 const submitFormToAPI = async (data) => {
-  return await $fetch("https://formspree.io/f/xkgbewpr", {
+  return await $fetch("https://sheetdb.io/api/v1/3xeeakfblwskb", {
     method: "POST",
     body: JSON.stringify(data),
     headers: {
@@ -265,6 +265,9 @@ const submitFormToAPI = async (data) => {
     },
   });
 };
+
+const { data } = await useFetch("https://sheetdb.io/api/v1/3xeeakfblwskb");
+console.log(data.value);
 </script>
 
 <style scoped>
