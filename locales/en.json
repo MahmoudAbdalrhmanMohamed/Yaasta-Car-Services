@@ -112,5 +112,9 @@
   },
   "dir": "md:-translate-x-full",
   "Made By Megatron": "Made By Megatron",
-  "Privacy-policy": "Privacy Policy"
+  "Privacy-policy": "Privacy Policy",
+  "notification": {
+    "success": "Success",
+    "message_sent": "Message sent successfully"
+  }
 }

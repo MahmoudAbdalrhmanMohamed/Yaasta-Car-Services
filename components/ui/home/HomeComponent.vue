@@ -57,11 +57,13 @@ useHead({
       as: "image",
       fetchpriority: "high",
       type: "image/webp",
+      tagPriority: "critical",
     },
     {
       rel: "prefetch",
       href: "/images/home/arrow.webm",
       type: "video/webm",
+      tagPriority: "critical",
     },
   ],
 });

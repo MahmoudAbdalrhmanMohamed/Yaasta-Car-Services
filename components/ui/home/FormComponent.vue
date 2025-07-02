@@ -1,5 +1,7 @@
 <template>
-  <section class="my-16 overflow-x-hidden containerClass grid md:grid-cols-2 gap-4 md:gap-12">
+  <section
+    class="my-16 overflow-x-hidden containerClass grid md:grid-cols-2 gap-4 md:gap-12"
+  >
     <div class="space-y-4">
       <p class="font-bold text-gray-950 md:text-3xl text-2xl">
         {{ $t("contactus.head") }}
@@ -136,11 +138,39 @@
         {{ $t("contactus.form.submit") }}
       </button>
     </VeeForm>
+
+    <transition name="left">
+      <div v-if="showNotification" class="fixed bottom-4 right-4 z-50">
+        <div
+          class="bg-green-100 border-s-4 border-green-500 text-green-700 p-4 rounded-lg shadow-lg"
+          role="alert"
+        >
+          <div class="flex items-center">
+            <Icon
+              name="mdi:check-circle-outline"
+              class="text-green-500 mr-2"
+              size="1.5rem"
+            />
+            <div>
+              <p class="font-bold">{{ $t("notification.success") }}</p>
+              <p>{{ $t("notification.message_sent") }}</p>
+            </div>
+            <button
+              @click="showNotification = false"
+              class="ms-4 text-green-700 hover:text-green-900"
+            >
+              <Icon name="mdi:close" size="1.2rem" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </transition>
   </section>
 </template>
 <script setup>
 const FormData = reactive({ name: "", email: "", phone: "", message: "" });
 
+const showNotification = ref(false);
 const { locale } = useI18n();
 
 const submit = (_, { resetForm }) => {
@@ -150,5 +180,31 @@ const submit = (_, { resetForm }) => {
   console.log(FormData.message);
 
   resetForm();
+
+  // Show notification
+  showNotification.value = true;
+
+  // Hide notification after 5 seconds
+  setTimeout(() => {
+    showNotification.value = false;
+  }, 5000);
 };
 </script>
+
+<style scoped>
+.left-enter-from,
+.left-leave-to {
+  transform: translateX(300px);
+  opacity: 0;
+}
+
+.left-enter-to,
+.left-leave-from {
+  transform: translateX(0);
+  opacity: 100;
+}
+.left-enter-active,
+.left-leave-active {
+  transition: 0.5s;
+}
+</style>

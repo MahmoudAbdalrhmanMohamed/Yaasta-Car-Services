@@ -112,5 +112,9 @@
   },
   "dir": "md:-translate-x-0",
   "Made By Megatron": "تم صنعه بواسطه مبجاترون",
-  "Privacy-policy": "سياسة الخصوصية"
+  "Privacy-policy": "سياسة الخصوصية",
+  "notification": {
+    "success": "تم بنجاح",
+    "message_sent": "تم إرسال الرسالة بنجاح"
+  }
 }
