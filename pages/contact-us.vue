@@ -143,7 +143,7 @@
     </VeeForm>
 
     <transition name="left">
-      <div v-if="showNotification" class="fixed bottom-4 right-4 z-50">
+      <div v-if="showSuccess" class="fixed bottom-4 right-4 z-50">
         <div
           class="bg-green-100 border-s-4 border-green-500 text-green-700 p-4 rounded-lg shadow-lg"
           role="alert"
@@ -151,7 +151,7 @@
           <div class="flex items-center">
             <Icon
               name="mdi:check-circle-outline"
-              class="text-green-500 mr-2"
+              class="text-green-500 me-2"
               size="1.5rem"
             />
             <div>
@@ -159,8 +159,35 @@
               <p>{{ $t("notification.message_sent") }}</p>
             </div>
             <button
-              @click="showNotification = false"
-              class="ms-4 text-green-700 hover:text-green-900"
+              @click="showSuccess = false"
+              class="ml-4 text-green-700 hover:text-green-900"
+            >
+              <Icon name="mdi:close" size="1.2rem" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </transition>
+    <transition name="left">
+      <!-- Error Notification -->
+      <div v-if="showError" class="fixed bottom-4 right-4 z-50">
+        <div
+          class="bg-red-100 border-s-4 border-red-500 text-red-700 p-4 rounded-lg shadow-lg"
+          role="alert"
+        >
+          <div class="flex items-center">
+            <Icon
+              name="mdi:alert-circle-outline"
+              class="text-red-500 me-2"
+              size="1.5rem"
+            />
+            <div>
+              <p class="font-bold">{{ $t("notification.error") }}</p>
+              <p>{{ errorMessage }}</p>
+            </div>
+            <button
+              @click="showError = false"
+              class="ml-4 text-red-700 hover:text-red-900"
             >
               <Icon name="mdi:close" size="1.2rem" />
             </button>
@@ -170,27 +197,76 @@
     </transition>
   </section>
 </template>
+
 <script setup>
 const FormData = reactive({ name: "", email: "", phone: "", message: "" });
-
-const showNotification = ref(false);
+const showSuccess = ref(false);
+const showError = ref(false);
+const errorMessage = ref("");
 const { locale } = useI18n();
 
-const submit = (_, { resetForm }) => {
-  console.log(FormData.name);
-  console.log(FormData.email);
-  console.log(FormData.phone);
-  console.log(FormData.message);
+const submit = async (_, { resetForm }) => {
+  try {
+    const response = await submitFormToAPI(FormData);
 
-  resetForm();
+    if (response.ok) {
+      // Show success message from backend or default
+      showSuccess.value = true;
+      errorMessage.value =
+        response.message ||
+        (locale.value === "ar"
+          ? "تم إرسال رسالتك بنجاح"
+          : "Your message has been sent successfully");
+      setTimeout(() => (showSuccess.value = false), 5000);
+      resetForm();
+    } else {
+      // Show error message from backend
+      throw new Error(
+        response.message ||
+          (locale.value === "ar"
+            ? "فشل إرسال النموذج"
+            : "Form submission failed")
+      );
+    }
+  } catch (error) {
+    // Handle different types of errors
+    let message = error.message;
 
-  // Show notification
-  showNotification.value = true;
+    // If error comes from $fetch with response
+    if (error.response) {
+      const data = error.data || error.response._data;
+      message =
+        data?.message ||
+        (locale.value === "ar" ? "حدث خطأ في الخادم" : "Server error occurred");
 
-  // Hide notification after 5 seconds
-  setTimeout(() => {
-    showNotification.value = false;
-  }, 5000);
+      // Handle validation errors
+      if (error.response.status === 422 && data.errors) {
+        message = Object.values(data.errors).join("\n");
+      }
+    }
+
+    // Network errors
+    else if (error.name === "FetchError") {
+      message =
+        locale.value === "ar"
+          ? "تعذر الاتصال بالخادم"
+          : "Could not connect to server";
+    }
+
+    errorMessage.value = message;
+    showError.value = true;
+    setTimeout(() => (showError.value = false), 5000);
+  }
+};
+
+const submitFormToAPI = async (data) => {
+  return await $fetch("https://formspree.io/f/xkgbewpr", {
+    method: "POST",
+    body: JSON.stringify(data),
+    headers: {
+      "Content-Type": "application/json",
+    },
+  });
 };
 </script>
 

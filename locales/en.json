@@ -115,6 +115,7 @@
   "Privacy-policy": "Privacy Policy",
   "notification": {
     "success": "Success",
-    "message_sent": "Message sent successfully"
+    "message_sent": "Message sent successfully",
+    "error": "Error"
   }
 }

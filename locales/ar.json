@@ -115,6 +115,7 @@
   "Privacy-policy": "سياسة الخصوصية",
   "notification": {
     "success": "تم بنجاح",
-    "message_sent": "تم إرسال الرسالة بنجاح"
+    "message_sent": "تم إرسال الرسالة بنجاح",
+    "error": "خطأ"
   }
 }
