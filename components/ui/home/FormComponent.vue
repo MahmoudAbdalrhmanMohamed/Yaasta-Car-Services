@@ -196,7 +196,14 @@
 </template>
 
 <script setup>
-const FormData = reactive({ name: "", email: "", phone: "", message: "" });
+const date = new Date();
+const FormData = reactive({
+  id: date.toISOString(),
+  name: "",
+  email: "",
+  phone: "",
+  message: "",
+});
 const showSuccess = ref(false);
 const showError = ref(false);
 const errorMessage = ref("");
@@ -266,8 +273,8 @@ const submitFormToAPI = async (data) => {
   });
 };
 
-const { data } = await useFetch("https://sheetdb.io/api/v1/3xeeakfblwskb");
-console.log(data.value);
+// const { data } = await useFetch("https://sheetdb.io/api/v1/3xeeakfblwskb");
+// console.log(data.value);
 </script>
 
 <style scoped>

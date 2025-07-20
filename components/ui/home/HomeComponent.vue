@@ -18,7 +18,14 @@
         {{ $t("home.btn") }}
       </NuxtLink>
     </div>
-    <img src="/images/home/photo.webp" loading="eager" alt="img" />
+    <img
+      src="/images/home/photo.webp"
+      loading="eager"
+      alt="img"
+      v-once
+      :width="imgWidth"
+      :height="imgHeight"
+    />
 
     <div
       class="absolute -z-10 w-full h-full -top-52 left-0 bg-backgroundHeader"
@@ -40,8 +47,20 @@
 </template>
 
 <script setup>
-const localePath = useLocalePath();
+const device = useNuxtApp().$device;
 
+const localePath = useLocalePath();
+const imgWidth = computed(() => {
+  if (device.isMobile) return "200"; // Example mobile width
+  if (device.isTablet) return "400"; // Example tablet width
+  return "600"; // Desktop
+});
+
+const imgHeight = computed(() => {
+  if (device.isMobile) return "150";
+  if (device.isTablet) return "300";
+  return "400";
+});
 const go = () => {
   window.scrollTo({
     top: 9999,

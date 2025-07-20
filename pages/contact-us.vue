@@ -199,17 +199,24 @@
 </template>
 
 <script setup>
-const FormData = reactive({ name: "", email: "", phone: "", message: "" });
+const date = new Date();
+const FormData = reactive({
+  id: date.toISOString(),
+  name: "",
+  email: "",
+  phone: "",
+  message: "",
+});
 const showSuccess = ref(false);
 const showError = ref(false);
 const errorMessage = ref("");
-const { locale } = useI18n();
+const { locale, t } = useI18n();
 
 const submit = async (_, { resetForm }) => {
   try {
     const response = await submitFormToAPI(FormData);
 
-    if (response.ok) {
+    if (response) {
       // Show success message from backend or default
       showSuccess.value = true;
       errorMessage.value =
@@ -260,7 +267,7 @@ const submit = async (_, { resetForm }) => {
 };
 
 const submitFormToAPI = async (data) => {
-  return await $fetch("https://formspree.io/f/xkgbewpr", {
+  return await $fetch("https://sheetdb.io/api/v1/3xeeakfblwskb", {
     method: "POST",
     body: JSON.stringify(data),
     headers: {
@@ -268,6 +275,25 @@ const submitFormToAPI = async (data) => {
     },
   });
 };
+
+useSeoMeta({
+  title:
+    locale.value === "ar" ? "اتصل بنا - شركتنا" : "Contact Us - Our Company",
+  ogTitle:
+    locale.value === "ar" ? "اتصل بنا - شركتنا" : "Contact Us - Our Company",
+  description:
+    locale.value === "ar"
+      ? "تواصل معنا للحصول على دعم سريع واحترافي. نحن هنا لمساعدتك في أي استفسارات."
+      : "Get in touch with us for quick and professional support. We are here to help you.",
+  ogDescription:
+    locale.value === "ar"
+      ? "تواصل معنا للحصول على دعم سريع واحترافي. نحن هنا لمساعدتك في أي استفسارات."
+      : "Get in touch with us for quick and professional support. We are here to help you.",
+  ogType: "website",
+  ogUrl: "https://yourwebsite.com/contact", // change to real URL
+  ogImage: "https://yourwebsite.com/images/contact-us.jpg", // optional image
+  twitterCard: "summary_large_image",
+});
 </script>
 
 <style scoped>
